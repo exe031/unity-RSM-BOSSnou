@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 5997a8e5ee88bbe4195979ae22e3de86
+  - enabled: 1
+    path: Assets/Scenes/CaveEntrance.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Room1.unity
+    guid: 570b289653b991f498fb703ff7e9683f
+  - enabled: 1
+    path: Assets/Scenes/level2Unity.unity
+    guid: 1724ee65db98c4a4c92db54737515fa4
+  - enabled: 1
+    path: Assets/Scenes/level3unity.unity
+    guid: 4592ed97341041d40aa5e2c21ea3a603
+  - enabled: 1
+    path: Assets/Scenes/Game Over.unity
+    guid: d31860b7eb53c0c4f8839f8365934a28
+  - enabled: 1
+    path: Assets/Scenes/Gameover2.unity
+    guid: c9938220777d10a499249451b98b3cf5
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
